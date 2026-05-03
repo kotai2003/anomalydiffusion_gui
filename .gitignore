@@ -1,0 +1,73 @@
+# ─── upstream subrepo (own .git, treat as external) ────────────────────────
+anomalydiffusion/
+
+# ─── Python ────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.Python
+build/
+dist/
+develop-eggs/
+.installed.cfg
+.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ─── Virtual envs ──────────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# ─── Jupyter / IPython ─────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── ML artifacts (large, regenerable) ─────────────────────────────────────
+*.ckpt
+*.pt
+*.pth
+*.pckl
+*.safetensors
+*.onnx
+*.bin
+
+# ─── Datasets / generated data ─────────────────────────────────────────────
+data/
+datasets/
+generated_mask/
+generated_dataset/
+test-results/
+logs/
+checkpoints/
+*.lmdb
+
+# ─── IDE / editor ──────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── OneDrive / Windows ────────────────────────────────────────────────────
+desktop.ini
+*.lnk
+
+# ─── Logs / temp ───────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+.cache/
+result.csv
+results.csv
+
+# ─── Claude Code session-local (not user-local config) ─────────────────────
+.claude/settings.local.json
